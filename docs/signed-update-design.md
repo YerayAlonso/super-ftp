@@ -2,10 +2,16 @@
 
 ## Current production status (2026-12-04)
 
+- The [first stable Windows x64 release, v0.1.7](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.7), is served by `updates/stable.json` on `main`. The app uses that manifest when preview updates are off.
+- The exact project-signed installer passed an isolated Windows upgrade from public 0.1.6. The test confirmed the installed version, executable SHA-256 and uninstall. All ten release assets matched the staged files after unauthenticated download. The updater verified the public installer over HTTPS and rejected modified bytes and wrong versions.
+- The stable installer SHA-256 is `0f0d3544ada6d42ad7438972815d52abddd3865ec0c970f23ab7ec04d0d94ff7`. The installer has no Windows Authenticode signature.
+
+## Preview activation (2026-12-04)
+
 - Windows x64 preview updates point to the signed [v0.1.6 prerelease](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.6) through `updates/preview.json` on `main`.
 - [Isolated Windows upgrade run 47401697035](https://github.com/YerayAlonso/super-ftp/actions/runs/47401697035) passed the upgrade from public 0.1.5, installed-version and executable checks, and uninstall.
 - All ten published assets matched the verified candidate files after unauthenticated download. The application verified the public installer over HTTPS with the embedded project key and rejected modified bytes and wrong versions.
-- Installer SHA-256: `7bdc6e1dc6ef41842aa2ec472eb72524aadf5dd53a1b80726aa9232a33e820ee`. The stable channel is inactive. The installer has no Windows Authenticode signature.
+- Installer SHA-256: `7bdc6e1dc6ef41842aa2ec472eb72524aadf5dd53a1b80726aa9232a33e820ee`. The installer has no Windows Authenticode signature.
 
 ## Previous activation (2026-11-17)
 
@@ -29,6 +35,6 @@ The initial signed public preview feed targeted v0.1.3, with installer SHA-256 `
 
 ## Security and publishing notes
 
-The signing private key and password remain under the maintainer's control and must never be committed or uploaded. Tauri updater signatures are separate from Windows Authenticode; Windows may warn that the installer publisher is unknown. Super FTP remains preview software without an independent security audit. Startup checks contact GitHub and disclose ordinary network metadata such as the user's IP address.
+The signing private key and password remain under the maintainer's control and must never be committed or uploaded. The updater verifies Tauri signatures. Windows may warn that the installer publisher is unknown because the package lacks Authenticode. Super FTP has not undergone an independent security audit. Startup checks contact GitHub and disclose ordinary network metadata such as the user's IP address.
 
 The manifest generator (`scripts/create-update-manifest.mjs`) formats version-bound metadata but does not authenticate the signature or installer. Before publishing a feed, verify the exact signed artifact with the project's embedded updater public key, test rejection of modified bytes and wrong versions, and verify the public release asset hash. A GitHub release by itself does not activate an update channel; only the signed manifest does.

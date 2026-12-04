@@ -1,0 +1,9 @@
+{
+  "version": "0.1.7",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/YerayAlonso/super-ftp/releases/download/v0.1.7/Super.FTP_0.1.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSUlkYlVsdUttM0RaQlJPbzZUUVFocUtMMHJZUDdxc2ZSK1RDOVlkbXM1QzdGeDZhWDBzZTlKeDhQaVd1bnNTeWN0VmVGVGg3RDN1Y0ZBVzJOb0xWNm5qcE5nQ0NGRVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEyMjE1CWZpbGU6U3VwZXIuRlRQXzAuMS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNwpNWjNhTXRXalFEbHZzeko0SEFMeVUva1A4dk83c0tJM2x2MU9pSmJWQUpQNm9pVm5MVU41Vnhpd1owZ0RLcERDWk1rcng2ay9Bbm16Z3hFT1k4NnpCUT09Cg=="
+    }
+  }
+}
