@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "14adb0d32b12295b93f04c3fc86e71d30e07b8f1621b41dff7f03b14848ea13d",
+  "cargoLockSha256": "ebaf5bc0d513efe0d0853149e1141191919a68477b631b5306d7cfd6b0575e33",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -153,13 +153,6 @@
     },
     {
       "name": "block-buffer",
-      "version": "0.10.4",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/RustCrypto/utils"
-    },
-    {
-      "name": "block-buffer",
       "version": "0.12.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
@@ -307,7 +300,7 @@
     },
     {
       "name": "cookie",
-      "version": "0.18.2",
+      "version": "0.18.3",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/SergioBenitez/cookie-rs"
@@ -315,13 +308,6 @@
     {
       "name": "cpubits",
       "version": "0.1.1",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/RustCrypto/utils"
-    },
-    {
-      "name": "cpufeatures",
-      "version": "0.2.17",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/RustCrypto/utils"
@@ -360,13 +346,6 @@
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/crypto-bigint"
-    },
-    {
-      "name": "crypto-common",
-      "version": "0.1.6",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/RustCrypto/traits"
     },
     {
       "name": "crypto-common",
@@ -419,7 +398,7 @@
     },
     {
       "name": "curve25519-dalek",
-      "version": "5.0.0",
+      "version": "5.1.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "BSD-3-Clause",
       "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek"
@@ -500,13 +479,6 @@
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/JelteF/derive_more"
-    },
-    {
-      "name": "digest",
-      "version": "0.10.7",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/RustCrypto/traits"
     },
     {
       "name": "digest",
@@ -685,7 +657,7 @@
     },
     {
       "name": "form_urlencoded",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/rust-url"
@@ -759,20 +731,6 @@
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/rust-lang/futures-rs"
-    },
-    {
-      "name": "generic-array",
-      "version": "0.14.9",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT",
-      "repository": "https://github.com/fizyk20/generic-array.git"
-    },
-    {
-      "name": "generic-array",
-      "version": "1.4.5",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT",
-      "repository": "https://github.com/fizyk20/generic-array.git"
     },
     {
       "name": "getrandom",
@@ -1483,7 +1441,7 @@
     },
     {
       "name": "rand",
-      "version": "0.10.3",
+      "version": "0.10.4",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/rust-random/rand"
@@ -1560,7 +1518,7 @@
     },
     {
       "name": "russh",
-      "version": "0.65.2",
+      "version": "0.65.4",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
@@ -1627,13 +1585,6 @@
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "ISC",
       "repository": "https://github.com/rustls/webpki"
-    },
-    {
-      "name": "rustversion",
-      "version": "1.0.23",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/dtolnay/rustversion"
     },
     {
       "name": "salsa20",
@@ -1799,13 +1750,6 @@
     {
       "name": "sha1",
       "version": "0.11.0",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/RustCrypto/hashes"
-    },
-    {
-      "name": "sha2",
-      "version": "0.10.9",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/RustCrypto/hashes"
@@ -2001,28 +1945,28 @@
     },
     {
       "name": "tauri",
-      "version": "2.12.5",
+      "version": "2.12.7",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-build",
-      "version": "2.7.4",
+      "version": "2.7.6",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-codegen",
-      "version": "2.7.4",
+      "version": "2.7.6",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-macros",
-      "version": "2.7.4",
+      "version": "2.7.6",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
@@ -2057,21 +2001,21 @@
     },
     {
       "name": "tauri-runtime",
-      "version": "2.12.2",
+      "version": "2.12.4",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-runtime-wry",
-      "version": "2.12.3",
+      "version": "2.12.5",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-utils",
-      "version": "2.10.2",
+      "version": "2.10.4",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
@@ -2295,7 +2239,7 @@
     },
     {
       "name": "url",
-      "version": "2.5.8",
+      "version": "2.5.9",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/rust-url"
@@ -2323,7 +2267,7 @@
     },
     {
       "name": "uuid",
-      "version": "1.29.0",
+      "version": "1.29.3",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/uuid-rs/uuid"
