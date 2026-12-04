@@ -454,6 +454,19 @@
     }
   }
 
+  async function copyRemoteLink(entry: FileEntry) {
+    if (!activeTab) return;
+    const { host } = activeTab.connection;
+    const hostname = host.includes(':') && !host.startsWith('[') ? `[${host}]` : host;
+    const path = entry.path.split('/').map(encodeURIComponent).join('/');
+    try {
+      await navigator.clipboard.writeText(`https://${hostname}${path}`);
+      notify('Link copied to clipboard.', 'success');
+    } catch {
+      notify('Could not copy the link to the clipboard.');
+    }
+  }
+
   async function uploadFiles(directory: boolean) {
     const tab = activeTab;
     try {
@@ -990,6 +1003,7 @@
         onNewFolder={() => promptMkdir('remote')}
         onRename={promptRename}
         onDelete={promptDelete}
+        onCopyLink={copyRemoteLink}
         onProperties={(entry) => (properties = { entry, location: 'remote' })}
       />
     </div>

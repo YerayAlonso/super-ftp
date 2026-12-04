@@ -165,6 +165,24 @@ test('file context menus use the clicked item, preserve selections and confirm d
   expect(errors).toEqual([]);
 });
 
+test('copies the remote file as an HTTPS link with the server and encoded path', async ({ page }) => {
+  await mockDesktop(page);
+  await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/');
+  await page.locator('.connection-main').filter({ hasText: 'Còpies de seguretat' }).click();
+  const remote = page.getByRole('region', { name: 'Fitxers remots', exact: true });
+  await expect(remote.getByRole('row', { name: /readme.md/ })).toBeVisible();
+  const path = remote.getByLabel('Ruta remota', { exact: true });
+  await path.fill('/home/test/amb espai #1');
+  await path.press('Enter');
+  await remote.locator('[data-path="/home/test/amb espai #1/readme.md"]').click({ button: 'right' });
+  await page.getByRole('menuitem', { name: 'Copia l’enllaç' }).click();
+  await expect(page.getByText('Enllaç copiat al porta-retalls.')).toBeVisible();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
+    'https://backup.example.test/home/test/amb%20espai%20%231/readme.md',
+  );
+});
+
 test('background menus create folders in the correct pane and support keyboard dismissal', async ({
   page,
 }) => {

@@ -60,6 +60,7 @@
     onNewFolder?: () => void;
     onRename?: () => void;
     onDelete?: () => void;
+    onCopyLink?: (entry: FileEntry) => void;
     onProperties: (entry: FileEntry) => void;
     onInternalDrop?: (paths: string[]) => void;
   }
@@ -84,6 +85,7 @@
     onNewFolder,
     onRename,
     onDelete,
+    onCopyLink,
     onProperties,
     onInternalDrop,
   }: Props = $props();
@@ -701,6 +703,15 @@
         ><Trash2 size={15} />{i18n.t('Delete')}</button
       >
       {#if contextMenu.entries.length === 1}<div class="context-separator"></div>
+        {#if onCopyLink}
+          <button
+            role="menuitem"
+            onclick={() => {
+              const entry = contextMenu!.entries[0];
+              runMenu(() => onCopyLink?.(entry));
+            }}><Link size={15} />{i18n.t('Copy link')}</button
+          >
+        {/if}
         <button
           role="menuitem"
           onclick={() => {
