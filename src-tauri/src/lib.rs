@@ -7,6 +7,7 @@ mod state;
 mod storage;
 mod transfer;
 mod updates;
+mod window_state;
 
 #[cfg(test)]
 mod integration_tests;
@@ -19,8 +20,10 @@ pub fn run() {
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_updater::Builder::new().build())
         .setup(|app| {
-            let store = storage::Store::load(app.path().app_config_dir()?)?;
+            let config_dir = app.path().app_config_dir()?;
+            let store = storage::Store::load(config_dir.clone())?;
             app.manage(state::AppState::new(store));
+            window_state::create_main_window(app, &config_dir)?;
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![

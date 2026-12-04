@@ -16,6 +16,7 @@
         "title": "Super FTP",
         "width": 1320,
         "height": 860,
+        "create": false,
         "minWidth": 920,
         "minHeight": 640,
         "backgroundColor": "#111315",
