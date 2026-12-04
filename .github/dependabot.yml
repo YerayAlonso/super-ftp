@@ -8,6 +8,9 @@ updates:
       # Keep Node.js types aligned with Node 24 in the build and CI workflows.
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      # svelte-check still needs the TypeScript 6 JS API alongside @typescript/native.
+      - dependency-name: typescript
+        versions: ['>=7']
   - package-ecosystem: cargo
     directory: /src-tauri
     schedule:
