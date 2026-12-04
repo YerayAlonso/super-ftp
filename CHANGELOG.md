@@ -4,6 +4,19 @@ Notable changes will be recorded here.
 
 ## Unreleased
 
+## 0.1.6 — Windows preview
+
+- Copy an HTTPS link for a remote file from its context menu.
+- Restore the desktop window's position, size and maximized state between launches.
+- Updated frontend and Rust dependencies, adapted the SFTP integration tests, and refreshed third-party license notices.
+
+## 0.1.5 — Windows preview
+
+- Updated the SSH dependencies to fix the RSA timing advisory while retaining RSA authentication.
+- Expanded transfer recovery, OpenSSH interoperability and Windows credential-store and agent tests.
+
+## 0.1.3–0.1.4 — Windows previews
+
 - Check for new releases at startup, remember the preview preference, and prepare signed Windows updates.
 
 ## 0.1.2 — Preview

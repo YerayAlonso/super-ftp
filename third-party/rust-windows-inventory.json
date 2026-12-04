@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "5d8779e176dba47b64c2ab24f41ad182fc26bcef7c92b7bcb410d1a3d39b320e",
+  "cargoLockSha256": "065c75c7c3f11b59a6b1c10ff1c32322bd5ed179e7a44c7440c4ac022e85b1a4",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
