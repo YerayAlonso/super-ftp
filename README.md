@@ -4,9 +4,9 @@
 
 A simple desktop **SFTP** client for browsing local and remote files side by side, managing multiple connections and transferring files securely over SSH.
 
-**[Download the Windows preview](https://github.com/YerayAlonso/super-ftp/releases)** · [Get started](#getting-started) · [Build from source](#development) · [Security](SECURITY.md) · [Contribute](CONTRIBUTING.md)
+**[Download for Windows x64](https://github.com/YerayAlonso/super-ftp/releases)** · [Get started](#getting-started) · [Build from source](#development) · [Security](SECURITY.md) · [Contribute](CONTRIBUTING.md)
 
-> **Early preview:** The Windows x64 installer is unsigned, and the project has not been independently audited. macOS and Linux have not been tested on real devices; no installers are currently provided. Read the [preview limitations](#preview-limitations) and [security notes](SECURITY.md) before use.
+> The stable release is available for Windows x64. Windows may show an unknown-publisher warning because the installer lacks an Authenticode signature. The in-app updater verifies the project's signature. The project has not been independently audited. See the [limitations](#preview-limitations) and [security notes](SECURITY.md).
 
 ![Super FTP workspace in the web preview](docs/images/workspace-preview.png)
 
@@ -116,7 +116,9 @@ See [SECURITY.md](SECURITY.md) for the security model and limitations.
 
 **RSA keys:** published versions through 0.1.4 include a dependency with a timing advisory. Update to [0.1.5](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.5) to receive the upstream correction while retaining RSA support. See [SECURITY.md](SECURITY.md#rsa-timing-advisory).
 
-## Preview limitations
+<a id="preview-limitations"></a>
+
+## Limitations
 
 - SFTP only: no FTP, FTPS, SCP, remote terminal or remote command execution.
 - Up to 16 sessions, 200 profiles and 2,000 in-memory transfer tasks. The queue is not persisted; pause/resume and synchronization are not implemented.

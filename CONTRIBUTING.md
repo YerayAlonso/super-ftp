@@ -1,6 +1,6 @@
 # Contributing to Super FTP
 
-Thank you for helping improve Super FTP! This is a preview; small fixes, documentation, translations, accessibility feedback and carefully scoped features are welcome.
+Small fixes, documentation, translations, accessibility feedback and carefully scoped features are welcome.
 
 ## Before you start
 

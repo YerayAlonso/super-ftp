@@ -1,6 +1,6 @@
 # Security
 
-Super FTP is a preview. It has not undergone an independent security audit and cannot protect against a compromised operating system or user account.
+Super FTP has not undergone an independent security audit and cannot protect against a compromised operating system or user account.
 
 ## Implemented protections
 

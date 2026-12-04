@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "065c75c7c3f11b59a6b1c10ff1c32322bd5ed179e7a44c7440c4ac022e85b1a4",
+  "cargoLockSha256": "dd3760371c7fae2758533c4d51ee6b7e76e395653c0e04d58e35d87b1d6be750",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -1336,7 +1336,7 @@
     },
     {
       "name": "pin-project-lite",
-      "version": "0.2.17",
+      "version": "0.2.19",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/taiki-e/pin-project-lite"

@@ -4,6 +4,11 @@ Notable changes will be recorded here.
 
 ## Unreleased
 
+## 0.1.7 — Windows stable
+
+- First stable release for Windows x64.
+- Updated `pin-project-lite` to 0.2.19, replacing the yanked 0.2.17 release, and refreshed third-party license notices.
+
 ## 0.1.6 — Windows preview
 
 - Copy an HTTPS link for a remote file from its context menu.
@@ -37,4 +42,4 @@ Notable changes will be recorded here.
 - Eight interface languages, theme selection and adjustable interface size.
 - Loopback SFTP integration tests, UI tests and a multi-platform CI configuration.
 
-The application is a preview; see the [README](README.md#preview-limitations) for limitations and platform validation status.
+See the [README](README.md#preview-limitations) for limitations and platform validation status.
