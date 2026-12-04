@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "ebaf5bc0d513efe0d0853149e1141191919a68477b631b5306d7cfd6b0575e33",
+  "cargoLockSha256": "5d8779e176dba47b64c2ab24f41ad182fc26bcef7c92b7bcb410d1a3d39b320e",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -262,13 +262,6 @@
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/RustCrypto/stream-ciphers"
-    },
-    {
-      "name": "chrono",
-      "version": "0.4.45",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/chronotope/chrono"
     },
     {
       "name": "cipher",
@@ -1013,6 +1006,20 @@
       "repository": "https://github.com/dtolnay/itoa"
     },
     {
+      "name": "jiff",
+      "version": "1.1.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/jiff"
+    },
+    {
+      "name": "jiff-core",
+      "version": "1.1.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/jiff"
+    },
+    {
       "name": "jobserver",
       "version": "0.1.35",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
@@ -1532,7 +1539,7 @@
     },
     {
       "name": "russh-sftp",
-      "version": "3.0.1",
+      "version": "4.0.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/AspectUnk/russh-sftp"
@@ -1756,7 +1763,7 @@
     },
     {
       "name": "sha2",
-      "version": "0.11.1",
+      "version": "0.11.3",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/RustCrypto/hashes"
@@ -2526,7 +2533,7 @@
     },
     {
       "name": "zeroize",
-      "version": "1.9.1",
+      "version": "1.9.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/utils"
