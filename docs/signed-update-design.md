@@ -1,6 +1,13 @@
 # Signed update release record
 
-## Current production status (2026-11-17)
+## Current production status (2026-12-04)
+
+- Windows x64 preview updates point to the signed [v0.1.6 prerelease](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.6) through `updates/preview.json` on `main`.
+- [Isolated Windows upgrade run 47401697035](https://github.com/YerayAlonso/super-ftp/actions/runs/47401697035) passed the upgrade from public 0.1.5, installed-version and executable checks, and uninstall.
+- All ten published assets matched the verified candidate files after unauthenticated download. The application verified the public installer over HTTPS with the embedded project key and rejected modified bytes and wrong versions.
+- Installer SHA-256: `7bdc6e1dc6ef41842aa2ec472eb72524aadf5dd53a1b80726aa9232a33e820ee`. The stable channel is inactive. The installer has no Windows Authenticode signature.
+
+## Previous activation (2026-11-17)
 
 - Windows preview updates point to the signed [v0.1.5 prerelease](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.5) through `updates/preview.json` on `main`. Stable updates remain disabled.
 - The exact installer passed project-key signature verification, version binding, modified-byte rejection and wrong-version rejection. Installer SHA-256: `18c29039571d48233a9059873ddf27595cca6946e5e3ab750de68c311d7e7d87`.

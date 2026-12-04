@@ -1,9 +1,9 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/YerayAlonso/super-ftp/releases/download/v0.1.5/Super.FTP_0.1.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSUlkYlVsdUttM0VLcUdGZWlYNWw3QVZCamM2L2IyM2xsN01PMnY0RVpyUExMSVpYRlUrejdQUlpwUi94UVo0cmYyYXAvWngyYlV5Qjk3ajlwQUwzWjduVDNPV2tFandvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTE0NDQ2CWZpbGU6U3VwZXIuRlRQXzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQorL1NNT0VsNUNEb21ldVV1Yjg5Vm10bGlHbmNHSWtzbEVaWXdrWnF5UCtxYjN1T2E4ZEZrVng1YnNCaUVHSE5ERmJPWVVoU1h4KzVJWmlLOHIzb21EQT09Cg=="
+      "url": "https://github.com/YerayAlonso/super-ftp/releases/download/v0.1.6/Super.FTP_0.1.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSUlkYlVsdUttM0FVMnozSmVzUjZhKzBUT0xmZFc5bzNtRlRqbi9DMTczZUVQVS9CVGRORGVCclBnYkY1anFZaTVVNTdxbEFjYjFZbGd1dEc2LzllRlJITU9SQ2JBT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEwMDgxCWZpbGU6U3VwZXIuRlRQXzAuMS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNgo3WlZ0VDROL2I0djlRNXllVlZoRDFTU3hOVXhPSkxFQXhiMENuMU5yQTdvemEyZU9sSSsxeTlCQ015NGRaZDA1SnJhbzlYQXhUZGsrc1dnZ1JlWGRDZz09Cg=="
     }
   }
 }
