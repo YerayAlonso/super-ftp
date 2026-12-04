@@ -16,7 +16,7 @@ use russh::{
     server::{self, Auth, Msg, Server as _, Session},
 };
 use russh_sftp::protocol::{
-    Attrs, Data, File, FileAttributes, Handle, Name, OpenFlags, Status, StatusCode,
+    Attrs, Data, File, FileAttributes, Handle, Name, OpenFlags, SftpHandle, Status, StatusCode,
 };
 use tokio::sync::Mutex;
 use tokio_util::sync::CancellationToken;
@@ -161,6 +161,10 @@ fn status(id: u32) -> Status {
     }
 }
 
+fn path_from_handle(handle: &SftpHandle) -> Result<&str, StatusCode> {
+    std::str::from_utf8(handle.as_bytes()).map_err(|_| StatusCode::Failure)
+}
+
 impl SftpFixture {
     async fn attrs(&self, id: u32, path: &str) -> Result<Attrs, StatusCode> {
         let fs = self.fs.lock().await;
@@ -198,8 +202,8 @@ impl russh_sftp::server::Handler for SftpFixture {
     async fn lstat(&mut self, id: u32, path: String) -> Result<Attrs, StatusCode> {
         self.attrs(id, &path).await
     }
-    async fn fstat(&mut self, id: u32, handle: String) -> Result<Attrs, StatusCode> {
-        self.attrs(id, &handle).await
+    async fn fstat(&mut self, id: u32, handle: SftpHandle) -> Result<Attrs, StatusCode> {
+        self.attrs(id, path_from_handle(&handle)?).await
     }
 
     async fn opendir(&mut self, id: u32, path: String) -> Result<Handle, StatusCode> {
@@ -207,11 +211,15 @@ impl russh_sftp::server::Handler for SftpFixture {
             return Err(StatusCode::NoSuchFile);
         }
         self.read_dirs.remove(&path);
-        Ok(Handle { id, handle: path })
+        Ok(Handle {
+            id,
+            handle: path.into(),
+        })
     }
 
-    async fn readdir(&mut self, id: u32, path: String) -> Result<Name, StatusCode> {
-        if !self.read_dirs.insert(path.clone()) {
+    async fn readdir(&mut self, id: u32, handle: SftpHandle) -> Result<Name, StatusCode> {
+        let path = path_from_handle(&handle)?;
+        if !self.read_dirs.insert(path.to_owned()) {
             return Err(StatusCode::Eof);
         }
         let fs = self.fs.lock().await;
@@ -258,22 +266,26 @@ impl russh_sftp::server::Handler for SftpFixture {
         if !fs.files.contains_key(&path) {
             return Err(StatusCode::NoSuchFile);
         }
-        Ok(Handle { id, handle: path })
+        Ok(Handle {
+            id,
+            handle: path.into(),
+        })
     }
 
-    async fn close(&mut self, id: u32, _: String) -> Result<Status, StatusCode> {
+    async fn close(&mut self, id: u32, _: SftpHandle) -> Result<Status, StatusCode> {
         Ok(status(id))
     }
 
     async fn read(
         &mut self,
         id: u32,
-        path: String,
+        handle: SftpHandle,
         offset: u64,
         len: u32,
     ) -> Result<Data, StatusCode> {
+        let path = path_from_handle(&handle)?;
         let fs = self.fs.lock().await;
-        let bytes = fs.files.get(&path).ok_or(StatusCode::NoSuchFile)?;
+        let bytes = fs.files.get(path).ok_or(StatusCode::NoSuchFile)?;
         let start = offset as usize;
         if start >= bytes.len() {
             return Err(StatusCode::Eof);
@@ -287,15 +299,16 @@ impl russh_sftp::server::Handler for SftpFixture {
     async fn write(
         &mut self,
         id: u32,
-        path: String,
+        handle: SftpHandle,
         offset: u64,
         data: Vec<u8>,
     ) -> Result<Status, StatusCode> {
+        let path = path_from_handle(&handle)?;
         let mut fs = self.fs.lock().await;
         if fs.fail_write_after.is_some_and(|limit| offset >= limit) {
             return Err(StatusCode::Failure);
         }
-        let bytes = fs.files.get_mut(&path).ok_or(StatusCode::NoSuchFile)?;
+        let bytes = fs.files.get_mut(path).ok_or(StatusCode::NoSuchFile)?;
         let end = offset as usize + data.len();
         if end > 8 * 1024 * 1024 {
             return Err(StatusCode::Failure);
