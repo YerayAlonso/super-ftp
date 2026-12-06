@@ -1,8 +1,14 @@
 # Signed update release record
 
-## Current production status (2026-12-04)
+## Current production status (2026-12-07)
 
-- The [first stable Windows x64 release, v0.1.7](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.7), is served by `updates/stable.json` on `main`. The app uses that manifest when preview updates are off.
+- The [v0.1.8 Windows x64 stable release](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.8) is served by `updates/stable.json` on `main`.
+- [Isolated Windows upgrade run 47714217517](https://github.com/YerayAlonso/super-ftp/actions/runs/47714217517) passed the signed upgrade from public 0.1.7, including installed version, executable SHA-256 and uninstall. All ten release assets matched the staged files after unauthenticated download, and the updater verified the public installer over HTTPS.
+- Installer SHA-256 is `bb4008a5f32bfd412cf9f73b1601200504a4fccb39f0d5075bdd2c5f65da011a`. The installer has no Windows Authenticode signature.
+
+## First stable activation (2026-12-04)
+
+- The [first stable Windows x64 release, v0.1.7](https://github.com/YerayAlonso/super-ftp/releases/tag/v0.1.7), activated `updates/stable.json` on `main`. The app uses that manifest when preview updates are off.
 - The exact project-signed installer passed an isolated Windows upgrade from public 0.1.6. The test confirmed the installed version, executable SHA-256 and uninstall. All ten release assets matched the staged files after unauthenticated download. The updater verified the public installer over HTTPS and rejected modified bytes and wrong versions.
 - The stable installer SHA-256 is `0f0d3544ada6d42ad7438972815d52abddd3865ec0c970f23ab7ec04d0d94ff7`. The installer has no Windows Authenticode signature.
 
