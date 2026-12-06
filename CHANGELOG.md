@@ -4,6 +4,10 @@ Notable changes will be recorded here.
 
 ## Unreleased
 
+## 0.1.8 — Windows stable
+
+- Show the preview label only on prerelease builds in the sidebar and Help dialog.
+
 ## 0.1.7 — Windows stable
 
 - First stable release for Windows x64.

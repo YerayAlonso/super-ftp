@@ -1,4 +1,9 @@
 import { expect, test, type Page } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+const { version: appVersion } = JSON.parse(
+  readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+) as { version: string };
 
 async function chooseLanguage(page: Page, language: string) {
   await page.locator('.preferences-trigger').click();
@@ -22,8 +27,11 @@ test('English is the default language', async ({ page }) => {
 
 test('third-party notices are accessible in the help dialog', async ({ page }) => {
   await page.goto('/');
+  const previewSuffix = appVersion.split('+')[0].includes('-') ? ' PREVIEW' : '';
+  await expect(page.locator('.sidebar-bottom-row > span')).toHaveText(`v${appVersion}${previewSuffix}`);
   await page.getByRole('button', { name: 'Ajuda', exact: true }).click();
   const dialog = page.getByRole('dialog');
+  await expect(dialog.getByText(`SUPER FTP · ${appVersion}${previewSuffix}`, { exact: true })).toBeVisible();
   await expect(dialog.getByRole('button', { name: 'Comprova si hi ha actualitzacions' })).toHaveCount(0);
   await dialog.getByRole('button', { name: 'Llicències de tercers' }).click();
   const notices = dialog.getByRole('region', { name: 'Avisos de llicències de tercers (inventari de Windows)' });

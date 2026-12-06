@@ -61,6 +61,9 @@
   } from './lib/types';
   import { formatBytes, formatDate, formatPermissions, isActive } from './lib/format';
 
+  const isPrerelease = /^\d+\.\d+\.\d+-/.test(appVersion);
+  const previewLabel = $derived(isPrerelease ? i18n.t('PREVIEW') : '');
+
   let connections = $state<Connection[]>([]);
   let tabs = $state<SessionTab[]>([]);
   let activeTabId = $state<string | null>(null);
@@ -849,7 +852,7 @@
       <div class="sidebar-bottom-row">
         <span
           ><span class="tiny-dot"></span>{`v${appVersion}`}
-          <span class="version-label">{i18n.t('PREVIEW')}</span></span
+          {#if previewLabel}<span class="version-label">{previewLabel}</span>{/if}</span
         ><button
           class="icon-button"
           aria-label={i18n.t('Help and shortcuts')}
@@ -1275,7 +1278,7 @@
 
 {#if about}<Modal
     title={i18n.t('Small on the outside. Secure on the inside.')}
-    eyebrow={`SUPER FTP · ${appVersion} ${i18n.t('PREVIEW')}`}
+    eyebrow={`SUPER FTP · ${appVersion}${previewLabel ? ` ${previewLabel}` : ''}`}
     small
     onClose={() => (about = false)}
     ><p class="dialog-description">
