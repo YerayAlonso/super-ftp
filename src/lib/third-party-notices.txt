@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
-Cargo.lock SHA-256: 839c54fa31da04c131b87135c6e34b7a176d70d06fae7ccf8320c88354270a46
+Cargo.lock SHA-256: 99d9e3014475efa67b5b879d005b3b609ce24a848ef89f93b03d515bad1dc3d4
 package-lock.json SHA-256: 9be67a704ab467028d7cc8ddc4a2868f5cd713b2d00cf952dfd3a4a4b9210584
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
@@ -3785,7 +3785,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: ecdsa 0.17.0, ed25519 3.0.0, rfc6979 0.6.0, signature 3.0.0
+Packages: ecdsa 0.17.1, ed25519 3.0.0, rfc6979 0.6.0, signature 3.0.0
 
 Copyright (c) 2018-2026 RustCrypto Developers
 
@@ -4285,7 +4285,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: elliptic-curve 0.14.3, p256 0.14.0, p521 0.14.0
+Packages: elliptic-curve 0.14.3, p256 0.14.0, p521 0.14.1
 
 Copyright (c) 2020-2026 RustCrypto Developers
 
@@ -6040,7 +6040,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: adler2 2.0.1, anyhow 1.0.104, atomic-waker 1.1.2, camino 1.2.6, cargo-platform 0.1.9, cargo_metadata 0.19.2, curve25519-dalek-derive 0.1.1, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fastrand 2.5.0, group 0.14.0, itoa 1.0.18, once_cell 1.21.4, pin-project-lite 0.2.19, proc-macro2 1.0.107, quote 1.0.47, semver 1.0.28, serde 1.0.229, serde-untagged 0.1.9, serde_bytes 0.11.19, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.154, serde_repr 0.1.21, servo_arc 0.4.3, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
+Packages: adler2 2.0.1, anyhow 1.0.104, atomic-waker 1.1.2, camino 1.2.6, cargo-platform 0.1.9, cargo_metadata 0.19.2, curve25519-dalek-derive 0.1.1, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fastrand 2.5.0, group 0.14.0, itoa 1.0.18, once_cell 1.21.4, pin-project-lite 0.2.19, proc-macro2 1.0.107, quote 1.0.47, semver 1.0.28, serde 1.0.229, serde-untagged 0.1.9, serde_bytes 0.11.19, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.157, serde_repr 0.1.21, servo_arc 0.4.3, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -10706,7 +10706,7 @@ express Statement of Purpose.
 
 
 ========================================================================
-Rust package: ecdsa 0.17.0 — LICENSE-APACHE
+Rust package: ecdsa 0.17.1 — LICENSE-APACHE
 
                               Apache License
                         Version 2.0, January 2004
