@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "b41d3316ff55d28188748b0d88fa36df8a28f85da5d50512e0cfd469ca030147",
+  "cargoLockSha256": "5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -125,14 +125,14 @@
     },
     {
       "name": "bit-set",
-      "version": "0.8.0",
+      "version": "0.11.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
-      "repository": "https://github.com/contain-rs/bit-set"
+      "repository": "https://github.com/contain-rs/bit-vec"
     },
     {
       "name": "bit-vec",
-      "version": "0.8.0",
+      "version": "0.10.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/contain-rs/bit-vec"
@@ -209,7 +209,7 @@
     },
     {
       "name": "cargo_metadata",
-      "version": "0.19.2",
+      "version": "0.23.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/oli-obk/cargo_metadata"
@@ -223,7 +223,7 @@
     },
     {
       "name": "cargo-platform",
-      "version": "0.1.9",
+      "version": "0.3.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/rust-lang/cargo"
@@ -356,7 +356,7 @@
     },
     {
       "name": "cssparser",
-      "version": "0.37.0",
+      "version": "0.38.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MPL-2.0",
       "repository": "https://github.com/servo/rust-cssparser"
@@ -503,7 +503,7 @@
     },
     {
       "name": "dom_query",
-      "version": "0.28.0",
+      "version": "0.30.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/niklak/dom_query"
@@ -825,7 +825,7 @@
     },
     {
       "name": "html5ever",
-      "version": "0.39.0",
+      "version": "0.40.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/html5ever"
@@ -1028,14 +1028,14 @@
     },
     {
       "name": "json-patch",
-      "version": "4.2.0",
+      "version": "5.0.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/idubrov/json-patch"
     },
     {
       "name": "jsonptr",
-      "version": "0.7.1",
+      "version": "0.8.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/chanced/jsonptr"
@@ -1105,7 +1105,7 @@
     },
     {
       "name": "markup5ever",
-      "version": "0.39.0",
+      "version": "0.40.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/html5ever"
@@ -1175,7 +1175,7 @@
     },
     {
       "name": "muda",
-      "version": "0.20.0",
+      "version": "0.22.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/muda"
@@ -1301,35 +1301,35 @@
     },
     {
       "name": "phf",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/rust-phf/rust-phf"
     },
     {
       "name": "phf_codegen",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/rust-phf/rust-phf"
     },
     {
       "name": "phf_generator",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/rust-phf/rust-phf"
     },
     {
       "name": "phf_macros",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/rust-phf/rust-phf"
     },
     {
       "name": "phf_shared",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/rust-phf/rust-phf"
@@ -1504,7 +1504,7 @@
     },
     {
       "name": "rfd",
-      "version": "0.17.2",
+      "version": "0.18.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/PolyMeilex/rfd"
@@ -1644,7 +1644,7 @@
     },
     {
       "name": "selectors",
-      "version": "0.38.0",
+      "version": "0.41.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MPL-2.0",
       "repository": "https://github.com/servo/stylo"
@@ -1749,7 +1749,7 @@
     },
     {
       "name": "servo_arc",
-      "version": "0.4.3",
+      "version": "0.5.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/stylo"
@@ -1889,14 +1889,14 @@
     },
     {
       "name": "string_cache",
-      "version": "0.9.0",
+      "version": "0.11.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/string-cache"
     },
     {
       "name": "string_cache_codegen",
-      "version": "0.6.1",
+      "version": "0.11.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/string-cache"
@@ -1945,56 +1945,56 @@
     },
     {
       "name": "tao",
-      "version": "0.37.2",
+      "version": "0.38.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/tauri-apps/tao"
     },
     {
       "name": "tauri",
-      "version": "2.12.7",
+      "version": "2.13.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-build",
-      "version": "2.7.6",
+      "version": "2.8.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-codegen",
-      "version": "2.7.6",
+      "version": "2.8.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-macros",
-      "version": "2.7.6",
+      "version": "2.8.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-plugin",
-      "version": "2.7.2",
+      "version": "2.8.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-plugin-dialog",
-      "version": "2.8.4",
+      "version": "2.9.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/plugins-workspace"
     },
     {
       "name": "tauri-plugin-fs",
-      "version": "2.7.1",
+      "version": "2.8.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/plugins-workspace"
@@ -2008,21 +2008,21 @@
     },
     {
       "name": "tauri-runtime",
-      "version": "2.12.4",
+      "version": "2.13.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-runtime-wry",
-      "version": "2.12.5",
+      "version": "2.13.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
     },
     {
       "name": "tauri-utils",
-      "version": "2.10.4",
+      "version": "2.11.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
@@ -2316,7 +2316,7 @@
     },
     {
       "name": "web_atoms",
-      "version": "0.2.6",
+      "version": "0.3.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/servo/html5ever"
@@ -2498,7 +2498,7 @@
     },
     {
       "name": "wry",
-      "version": "0.57.1",
+      "version": "0.58.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/wry"
