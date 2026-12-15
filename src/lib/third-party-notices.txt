@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
 Cargo.lock SHA-256: 5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42
-package-lock.json SHA-256: b62c320c21226543686b0dc0a943697794a97df52e4f9b69d3bada17e1f6323d
+package-lock.json SHA-256: 3f55df1c9d9bdb0f177b9a1b8bb568309ad0ca8b77f1b0c76870825a076629c5
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
 Review notices, source availability and exact distributed dependencies before release.
@@ -14471,7 +14471,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/wry.git
 Creator: Person: Daniel Thompson-Yvetot
 
 ========================================================================
-npm: @fontsource-variable/inter 5.3.0 (OFL-1.1) — LICENSE
+npm: @fontsource-variable/inter 5.3.1 (OFL-1.1) — LICENSE
 
 Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
