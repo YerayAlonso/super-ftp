@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
-Cargo.lock SHA-256: 99d9e3014475efa67b5b879d005b3b609ce24a848ef89f93b03d515bad1dc3d4
+Cargo.lock SHA-256: b41d3316ff55d28188748b0d88fa36df8a28f85da5d50512e0cfd469ca030147
 package-lock.json SHA-256: 9be67a704ab467028d7cc8ddc4a2868f5cd713b2d00cf952dfd3a4a4b9210584
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
@@ -905,7 +905,7 @@ Apache License
 
 ========================================================================
 Rust: Apache License 2.0 (Apache-2.0)
-Packages: aws-lc-sys 0.47.0, dunce 1.0.5, pageant 0.2.5, russh 0.65.4, russh-cryptovec 0.62.0, russh-util 0.52.0, sync_wrapper 1.0.2
+Packages: aws-lc-sys 0.47.0, dunce 1.0.5, pageant 0.2.5, russh 0.66.1, russh-cryptovec 0.66.0, russh-util 0.66.0, sync_wrapper 1.0.2
 
 Apache License
 Version 2.0, January 2004
@@ -4444,7 +4444,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: argon2 0.6.0, crypto-bigint 0.7.11, pkcs1 0.8.0, pkcs5 0.8.1, scrypt 0.12.0, sec1 0.8.1, spki 0.8.1, ssh-encoding 0.3.0, ssh-key 0.7.0-rc.12
+Packages: argon2 0.6.0, crypto-bigint 0.7.11, pkcs1 0.8.0, pkcs5 0.8.1, scrypt 0.12.0, sec1 0.8.1, spki 0.8.1, ssh-encoding 0.4.0-rc.2, ssh-key 0.7.0-rc.13
 
 Copyright (c) 2021-2026 The RustCrypto Project Developers
 
@@ -4650,7 +4650,7 @@ THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: cpubits 0.1.1, ssh-cipher 0.3.0
+Packages: cpubits 0.1.1, ssh-cipher 0.4.0-rc.0
 
 Copyright (c) 2023-2026 The RustCrypto Project Developers
 
@@ -4737,7 +4737,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: ml-kem 0.3.4, module-lattice 0.2.4
+Packages: ml-kem 0.3.7, module-lattice 0.2.6
 
 Copyright (c) 2024-2026 RustCrypto Developers
 
