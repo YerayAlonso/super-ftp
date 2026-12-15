@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "839c54fa31da04c131b87135c6e34b7a176d70d06fae7ccf8320c88354270a46",
+  "cargoLockSha256": "b41d3316ff55d28188748b0d88fa36df8a28f85da5d50512e0cfd469ca030147",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -545,7 +545,7 @@
     },
     {
       "name": "ecdsa",
-      "version": "0.17.0",
+      "version": "0.17.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/signatures"
@@ -1161,14 +1161,14 @@
     },
     {
       "name": "ml-kem",
-      "version": "0.3.4",
+      "version": "0.3.7",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/KEMs"
     },
     {
       "name": "module-lattice",
-      "version": "0.2.4",
+      "version": "0.2.6",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/KEMs"
@@ -1252,7 +1252,7 @@
     },
     {
       "name": "p521",
-      "version": "0.14.0",
+      "version": "0.14.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/elliptic-curves"
@@ -1525,14 +1525,14 @@
     },
     {
       "name": "russh",
-      "version": "0.65.4",
+      "version": "0.66.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
     },
     {
       "name": "russh-cryptovec",
-      "version": "0.62.0",
+      "version": "0.66.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
@@ -1546,7 +1546,7 @@
     },
     {
       "name": "russh-util",
-      "version": "0.52.0",
+      "version": "0.66.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
@@ -1693,7 +1693,7 @@
     },
     {
       "name": "serde_json",
-      "version": "1.0.154",
+      "version": "1.0.157",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/serde-rs/json"
@@ -1854,21 +1854,21 @@
     },
     {
       "name": "ssh-cipher",
-      "version": "0.3.0",
+      "version": "0.4.0-rc.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
     },
     {
       "name": "ssh-encoding",
-      "version": "0.3.0",
+      "version": "0.4.0-rc.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
     },
     {
       "name": "ssh-key",
-      "version": "0.7.0-rc.12",
+      "version": "0.7.0-rc.13",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
