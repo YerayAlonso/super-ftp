@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
 Cargo.lock SHA-256: b41d3316ff55d28188748b0d88fa36df8a28f85da5d50512e0cfd469ca030147
-package-lock.json SHA-256: 9be67a704ab467028d7cc8ddc4a2868f5cd713b2d00cf952dfd3a4a4b9210584
+package-lock.json SHA-256: 67b67d1631477e473efb849d11a54a705776baa24751da568c955a6d819c7753
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
 Review notices, source availability and exact distributed dependencies before release.
@@ -19078,7 +19078,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-npm: prettier 3.9.10 (MIT) — LICENSE
+npm: prettier 3.10.2 (MIT) — LICENSE
 
 Copyright © James Long and contributors
 
