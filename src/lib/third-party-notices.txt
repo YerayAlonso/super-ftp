@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
-Cargo.lock SHA-256: b41d3316ff55d28188748b0d88fa36df8a28f85da5d50512e0cfd469ca030147
-package-lock.json SHA-256: a565125e8bec09da3e035ebf8a9e3aa5ed6c3b6326bcfcac429cd6162e2d6827
+Cargo.lock SHA-256: 5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42
+package-lock.json SHA-256: b62c320c21226543686b0dc0a943697794a97df52e4f9b69d3bada17e1f6323d
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
 Review notices, source availability and exact distributed dependencies before release.
@@ -699,7 +699,7 @@ limitations under the License.
 
 ========================================================================
 Rust: Apache License 2.0 (Apache-2.0)
-Packages: dpi 0.1.2, tao 0.37.2
+Packages: dpi 0.1.2, tao 0.38.0
 
 Apache License
                            Version 2.0, January 2004
@@ -1975,7 +1975,7 @@ THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: string_cache 0.9.0, string_cache_codegen 0.6.1
+Packages: string_cache 0.11.0, string_cache_codegen 0.11.2
 
 Copyright (c) 2012-2013 Mozilla Foundation
 
@@ -2303,7 +2303,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: html5ever 0.39.0, markup5ever 0.39.0, web_atoms 0.2.6
+Packages: html5ever 0.40.1, markup5ever 0.40.0, web_atoms 0.3.0
 
 Copyright (c) 2014 The html5ever Project Developers
 
@@ -4594,7 +4594,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: bit-set 0.8.0, bit-vec 0.8.0
+Packages: bit-set 0.11.1, bit-vec 0.10.2
 
 Copyright (c) 2023 The Rust Project Developers
 
@@ -5121,7 +5121,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: tauri 2.12.7, tauri-build 2.7.6, tauri-codegen 2.7.6, tauri-macros 2.7.6, tauri-runtime 2.12.4, tauri-runtime-wry 2.12.5, tauri-utils 2.10.4
+Packages: tauri 2.13.0, tauri-build 2.8.1, tauri-codegen 2.8.1, tauri-macros 2.8.1, tauri-runtime 2.13.1, tauri-runtime-wry 2.13.0, tauri-utils 2.11.1
 
 MIT License
 
@@ -5202,7 +5202,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: json-patch 4.2.0
+Packages: json-patch 5.0.0
 
 MIT License
 
@@ -5500,7 +5500,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: rfd 0.17.2
+Packages: rfd 0.18.0
 
 MIT License
 
@@ -5554,7 +5554,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: wry 0.57.1
+Packages: wry 0.58.2
 
 MIT License
 
@@ -5677,7 +5677,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: rfd 0.17.2
+Packages: rfd 0.18.0
 
 MIT License
 
@@ -5704,7 +5704,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: jsonptr 0.7.1
+Packages: jsonptr 0.8.2
 
 MIT License
 
@@ -5731,7 +5731,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: muda 0.20.0
+Packages: muda 0.22.2
 
 MIT License
 
@@ -5758,7 +5758,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: dom_query 0.28.0
+Packages: dom_query 0.30.0
 
 MIT License
 
@@ -5817,7 +5817,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: brotli-decompressor 6.2.0, cargo_toml 1.0.1, delegate 0.13.5, dpi 0.1.2, md5 0.8.1, minisign-verify 0.3.0, super-ftp 0.1.8, tauri-plugin 2.7.2, tauri-plugin-dialog 2.8.4, tauri-plugin-fs 2.7.1, tauri-plugin-updater 2.14.1, webview2-com 0.39.1, webview2-com-macros 0.8.1, webview2-com-sys 0.39.1, windows 0.62.2, windows-collections 0.3.2, windows-core 0.62.2, windows-future 0.3.2, windows-implement 0.60.2, windows-interface 0.59.3, windows-link 0.2.1, windows-numerics 0.3.1, windows-registry 0.6.1, windows-result 0.4.1, windows-strings 0.5.1, windows-sys 0.61.2, windows-threading 0.2.1, windows-version 0.1.7
+Packages: brotli-decompressor 6.2.0, cargo_toml 1.0.1, delegate 0.13.5, dpi 0.1.2, md5 0.8.1, minisign-verify 0.3.0, super-ftp 0.1.8, tauri-plugin 2.8.1, tauri-plugin-dialog 2.9.0, tauri-plugin-fs 2.8.0, tauri-plugin-updater 2.14.1, webview2-com 0.39.1, webview2-com-macros 0.8.1, webview2-com-sys 0.39.1, windows 0.62.2, windows-collections 0.3.2, windows-core 0.62.2, windows-future 0.3.2, windows-implement 0.60.2, windows-interface 0.59.3, windows-link 0.2.1, windows-numerics 0.3.1, windows-registry 0.6.1, windows-result 0.4.1, windows-strings 0.5.1, windows-sys 0.61.2, windows-threading 0.2.1, windows-version 0.1.7
 
 MIT License
 
@@ -6040,7 +6040,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: adler2 2.0.1, anyhow 1.0.104, atomic-waker 1.1.2, camino 1.2.6, cargo-platform 0.1.9, cargo_metadata 0.19.2, curve25519-dalek-derive 0.1.1, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fastrand 2.5.0, group 0.14.0, itoa 1.0.18, once_cell 1.21.4, pin-project-lite 0.2.19, proc-macro2 1.0.107, quote 1.0.47, semver 1.0.28, serde 1.0.229, serde-untagged 0.1.9, serde_bytes 0.11.19, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.157, serde_repr 0.1.21, servo_arc 0.4.3, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
+Packages: adler2 2.0.1, anyhow 1.0.104, atomic-waker 1.1.2, camino 1.2.6, cargo-platform 0.3.2, cargo_metadata 0.23.1, curve25519-dalek-derive 0.1.1, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fastrand 2.5.0, group 0.14.0, itoa 1.0.18, once_cell 1.21.4, pin-project-lite 0.2.19, proc-macro2 1.0.107, quote 1.0.47, semver 1.0.28, serde 1.0.229, serde-untagged 0.1.9, serde_bytes 0.11.19, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.157, serde_repr 0.1.21, servo_arc 0.5.0, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -6180,7 +6180,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: phf 0.13.1, phf_codegen 0.13.1, phf_generator 0.13.1, phf_macros 0.13.1, phf_shared 0.13.1
+Packages: phf 0.14.0, phf_codegen 0.14.0, phf_generator 0.14.0, phf_macros 0.14.0, phf_shared 0.14.0
 
 The MIT License (MIT)
 
@@ -7041,9 +7041,9 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 ========================================================================
 Rust: Mozilla Public License 2.0 (MPL-2.0)
-Packages: cssparser 0.37.0, cssparser-macros 0.7.1
+Packages: cssparser 0.38.0, cssparser-macros 0.7.1
 Published source archives:
-cssparser 0.37.0: https://crates.io/api/v1/crates/cssparser/0.37.0/download
+cssparser 0.38.0: https://crates.io/api/v1/crates/cssparser/0.38.0/download
 cssparser-macros 0.7.1: https://crates.io/api/v1/crates/cssparser-macros/0.7.1/download
 
 Mozilla Public License Version 2.0
@@ -7423,10 +7423,10 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 ========================================================================
 Rust: Mozilla Public License 2.0 (MPL-2.0)
-Packages: option-ext 0.2.0, selectors 0.38.0
+Packages: option-ext 0.2.0, selectors 0.41.0
 Published source archives:
 option-ext 0.2.0: https://crates.io/api/v1/crates/option-ext/0.2.0/download
-selectors 0.38.0: https://crates.io/api/v1/crates/selectors/0.38.0/download
+selectors 0.41.0: https://crates.io/api/v1/crates/selectors/0.41.0/download
 
 Mozilla Public License Version 2.0
 ==================================
@@ -8891,7 +8891,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ========================================================================
-Rust package: bit-set 0.8.0 — LICENSE-APACHE
+Rust package: bit-set 0.11.1 — LICENSE-APACHE
 
                               Apache License
                         Version 2.0, January 2004
@@ -11757,7 +11757,7 @@ Rust package: ipnet 2.12.2 — LICENSE-APACHE
 
 
 ========================================================================
-Rust package: jsonptr 0.7.1 — LICENSE-APACHE
+Rust package: jsonptr 0.8.2 — LICENSE-APACHE
 
                                  Apache License
                            Version 2.0, January 2004
@@ -12324,7 +12324,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 
 ========================================================================
-Rust package: muda 0.20.0 — LICENSE.spdx
+Rust package: muda 0.22.2 — LICENSE.spdx
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -13527,7 +13527,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 
 ========================================================================
-Rust package: tao 0.37.2 — LICENSE.spdx
+Rust package: tao 0.38.0 — LICENSE.spdx
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -13550,7 +13550,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 
 ========================================================================
-Rust package: tauri-plugin-dialog 2.8.4 — LICENSE.spdx
+Rust package: tauri-plugin-dialog 2.9.0 — LICENSE.spdx
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -14447,7 +14447,7 @@ Rust package: windows 0.62.2 — license-mit
 
 
 ========================================================================
-Rust package: wry 0.57.1 — LICENSE.spdx
+Rust package: wry 0.58.2 — LICENSE.spdx
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -15071,7 +15071,7 @@ SOFTWARE.
 
 
 ========================================================================
-npm: @tauri-apps/api 2.12.4 (Apache-2.0 OR MIT) — LICENSE-APACHE-2.0
+npm: @tauri-apps/api 2.13.0 (Apache-2.0 OR MIT) — LICENSE-APACHE-2.0
 
 
                                  Apache License
@@ -15253,7 +15253,7 @@ npm: @tauri-apps/api 2.12.4 (Apache-2.0 OR MIT) — LICENSE-APACHE-2.0
 
 
 ========================================================================
-npm: @tauri-apps/api 2.12.4 (Apache-2.0 OR MIT) — LICENSE-MIT
+npm: @tauri-apps/api 2.13.0 (Apache-2.0 OR MIT) — LICENSE-MIT
 
 MIT License
 
@@ -15276,31 +15276,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
-========================================================================
-npm: @tauri-apps/api 2.12.4 (Apache-2.0 OR MIT) — LICENSE.spdx
-
-SPDXVersion: SPDX-2.1
-DataLicense: CC0-1.0
-PackageName: tauri
-DataFormat: SPDXRef-1
-PackageSupplier: Organization: The Tauri Programme in the Commons Conservancy
-PackageHomePage: https://tauri.app
-PackageLicenseDeclared: Apache-2.0
-PackageLicenseDeclared: MIT
-PackageCopyrightText: 2019-2025, The Tauri Programme in the Commons Conservancy
-PackageSummary: <text>Tauri is a rust project that enables developers to make secure
-and small desktop applications using a web frontend.
-                </text>
-PackageComment: <text>The package includes the following libraries; see
-Relationship information.
-                </text>
-Created: 2019-05-20T09:00:00Z
-PackageDownloadLocation: git://github.com/tauri-apps/tauri
-PackageDownloadLocation: git+https://github.com/tauri-apps/tauri.git
-PackageDownloadLocation: git+ssh://github.com/tauri-apps/tauri.git
-Creator: Person: Daniel Thompson-Yvetot
 
 
 ========================================================================
@@ -15512,7 +15487,7 @@ SOFTWARE.
 
 
 ========================================================================
-npm: @tauri-apps/plugin-dialog 2.8.4 (MIT OR Apache-2.0) — LICENSE.spdx
+npm: @tauri-apps/plugin-dialog 2.9.0 (MIT OR Apache-2.0) — LICENSE.spdx
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
