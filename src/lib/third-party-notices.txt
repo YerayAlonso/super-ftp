@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
 Cargo.lock SHA-256: b41d3316ff55d28188748b0d88fa36df8a28f85da5d50512e0cfd469ca030147
-package-lock.json SHA-256: 7835895524d166df53a6a440bcb85d4965238b1b99ab59be24a6b427d4da48d7
+package-lock.json SHA-256: a565125e8bec09da3e035ebf8a9e3aa5ed6c3b6326bcfcac429cd6162e2d6827
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
 Review notices, source availability and exact distributed dependencies before release.
@@ -19090,7 +19090,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ========================================================================
-npm: prettier-plugin-svelte 4.1.1 (MIT) — LICENSE
+npm: prettier-plugin-svelte 4.2.0 (MIT) — LICENSE
 
 MIT License
 
