@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
-Cargo.lock SHA-256: 5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42
+Cargo.lock SHA-256: 498e10dbff7d364ca409b30f999008284da2d36517af96d70ca552396a1cfbdb
 package-lock.json SHA-256: 3f55df1c9d9bdb0f177b9a1b8bb568309ad0ca8b77f1b0c76870825a076629c5
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
@@ -6040,7 +6040,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: adler2 2.0.1, anyhow 1.0.104, atomic-waker 1.1.2, camino 1.2.6, cargo-platform 0.3.2, cargo_metadata 0.23.1, curve25519-dalek-derive 0.1.1, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fastrand 2.5.0, group 0.14.0, itoa 1.0.18, once_cell 1.21.4, pin-project-lite 0.2.19, proc-macro2 1.0.107, quote 1.0.47, semver 1.0.28, serde 1.0.229, serde-untagged 0.1.9, serde_bytes 0.11.19, serde_core 1.0.229, serde_derive 1.0.229, serde_derive_internals 0.29.1, serde_json 1.0.157, serde_repr 0.1.21, servo_arc 0.5.0, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
+Packages: adler2 2.0.1, anyhow 1.0.104, atomic-waker 1.1.2, camino 1.2.6, cargo-platform 0.3.2, cargo_metadata 0.23.1, curve25519-dalek-derive 0.1.1, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, erased-serde 0.4.11, fastrand 2.5.0, group 0.14.0, itoa 1.0.18, once_cell 1.21.4, pin-project-lite 0.2.19, proc-macro2 1.0.107, quote 1.0.47, semver 1.0.28, serde 1.0.230, serde-untagged 0.1.9, serde_bytes 0.11.19, serde_core 1.0.230, serde_derive 1.0.230, serde_derive_internals 0.29.1, serde_json 1.0.157, serde_repr 0.1.21, servo_arc 0.5.0, syn 2.0.119, syn 3.0.9, thiserror 2.0.21, thiserror-impl 2.0.21, typed-path 0.13.0, typeid 1.0.3, unicode-ident 1.0.27, zmij 1.0.23
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
