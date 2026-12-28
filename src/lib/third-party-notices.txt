@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
 Cargo.lock SHA-256: 5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42
-package-lock.json SHA-256: 3f55df1c9d9bdb0f177b9a1b8bb568309ad0ca8b77f1b0c76870825a076629c5
+package-lock.json SHA-256: 3ce4fdbac6292554dd8332a6a82d224710635e975c59b8763c6e6abecc8188c6
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
 Review notices, source availability and exact distributed dependencies before release.
@@ -15589,7 +15589,7 @@ npm: @types/estree 1.0.10 (MIT) — LICENSE
 
 
 ========================================================================
-npm: @types/node 24.19.4 (MIT) — LICENSE
+npm: @types/node 24.19.5 (MIT) — LICENSE
 
     MIT License
 
