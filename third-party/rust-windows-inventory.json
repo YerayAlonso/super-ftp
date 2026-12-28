@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42",
+  "cargoLockSha256": "a8be887abdb1e5acdcc4eaec1f51a9a7767ca0849e19694ce74191488b33e804",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -1154,7 +1154,7 @@
     },
     {
       "name": "mio",
-      "version": "1.2.4",
+      "version": "1.2.6",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/tokio-rs/mio"
@@ -2092,7 +2092,7 @@
     },
     {
       "name": "tokio",
-      "version": "1.54.1",
+      "version": "1.55.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT",
       "repository": "https://github.com/tokio-rs/tokio"
@@ -2401,6 +2401,13 @@
     {
       "name": "windows-interface",
       "version": "0.59.3",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs"
+    },
+    {
+      "name": "windows-link",
+      "version": "0.101.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/microsoft/windows-rs"

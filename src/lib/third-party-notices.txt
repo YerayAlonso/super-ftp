@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
-Cargo.lock SHA-256: 5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42
+Cargo.lock SHA-256: a8be887abdb1e5acdcc4eaec1f51a9a7767ca0849e19694ce74191488b33e804
 package-lock.json SHA-256: 3f55df1c9d9bdb0f177b9a1b8bb568309ad0ca8b77f1b0c76870825a076629c5
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
@@ -2125,7 +2125,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: mio 1.2.4
+Packages: mio 1.2.6
 
 Copyright (c) 2014 Carl Lerche and other MIO contributors
 
@@ -5817,7 +5817,7 @@ SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: brotli-decompressor 6.2.0, cargo_toml 1.0.1, delegate 0.13.5, dpi 0.1.2, md5 0.8.1, minisign-verify 0.3.0, super-ftp 0.1.8, tauri-plugin 2.8.1, tauri-plugin-dialog 2.9.0, tauri-plugin-fs 2.8.0, tauri-plugin-updater 2.14.1, webview2-com 0.39.1, webview2-com-macros 0.8.1, webview2-com-sys 0.39.1, windows 0.62.2, windows-collections 0.3.2, windows-core 0.62.2, windows-future 0.3.2, windows-implement 0.60.2, windows-interface 0.59.3, windows-link 0.2.1, windows-numerics 0.3.1, windows-registry 0.6.1, windows-result 0.4.1, windows-strings 0.5.1, windows-sys 0.61.2, windows-threading 0.2.1, windows-version 0.1.7
+Packages: brotli-decompressor 6.2.0, cargo_toml 1.0.1, delegate 0.13.5, dpi 0.1.2, md5 0.8.1, minisign-verify 0.3.0, super-ftp 0.1.8, tauri-plugin 2.8.1, tauri-plugin-dialog 2.9.0, tauri-plugin-fs 2.8.0, tauri-plugin-updater 2.14.1, webview2-com 0.39.1, webview2-com-macros 0.8.1, webview2-com-sys 0.39.1, windows 0.62.2, windows-collections 0.3.2, windows-core 0.62.2, windows-future 0.3.2, windows-implement 0.60.2, windows-interface 0.59.3, windows-link 0.101.0, windows-link 0.2.1, windows-numerics 0.3.1, windows-registry 0.6.1, windows-result 0.4.1, windows-strings 0.5.1, windows-sys 0.61.2, windows-threading 0.2.1, windows-version 0.1.7
 
 MIT License
 
@@ -5841,7 +5841,7 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: tokio 1.54.1, tokio-util 0.7.20
+Packages: tokio 1.55.0, tokio-util 0.7.20
 
 MIT License
 
