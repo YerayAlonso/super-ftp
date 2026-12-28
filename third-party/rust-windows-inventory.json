@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42",
+  "cargoLockSha256": "52abe9137a4486c10297b62de52564398c6f8b0d26b116f9cb23de70ae71faa1",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -1832,13 +1832,6 @@
       "repository": "https://github.com/rust-lang/socket2"
     },
     {
-      "name": "softbuffer",
-      "version": "0.4.8",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/rust-windowing/softbuffer"
-    },
-    {
       "name": "spki",
       "version": "0.8.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
@@ -1952,7 +1945,7 @@
     },
     {
       "name": "tauri",
-      "version": "2.13.0",
+      "version": "2.13.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
@@ -2015,7 +2008,7 @@
     },
     {
       "name": "tauri-runtime-wry",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
