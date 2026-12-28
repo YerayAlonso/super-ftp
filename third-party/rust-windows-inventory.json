@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42",
+  "cargoLockSha256": "15c21c7b04e4c5761ac966c786ce5a3e7cdbd38a4b3fb04f6a724ba90380032d",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -1525,14 +1525,14 @@
     },
     {
       "name": "russh",
-      "version": "0.66.1",
+      "version": "0.66.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
     },
     {
       "name": "russh-cryptovec",
-      "version": "0.66.0",
+      "version": "0.66.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
@@ -1854,21 +1854,28 @@
     },
     {
       "name": "ssh-cipher",
-      "version": "0.4.0-rc.0",
+      "version": "0.4.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/RustCrypto/SSH"
+    },
+    {
+      "name": "ssh-derive",
+      "version": "0.4.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
     },
     {
       "name": "ssh-encoding",
-      "version": "0.4.0-rc.2",
+      "version": "0.4.3",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
     },
     {
       "name": "ssh-key",
-      "version": "0.7.0-rc.13",
+      "version": "0.7.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"

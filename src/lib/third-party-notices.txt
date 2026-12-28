@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
-Cargo.lock SHA-256: 5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42
+Cargo.lock SHA-256: 15c21c7b04e4c5761ac966c786ce5a3e7cdbd38a4b3fb04f6a724ba90380032d
 package-lock.json SHA-256: 3f55df1c9d9bdb0f177b9a1b8bb568309ad0ca8b77f1b0c76870825a076629c5
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
@@ -905,7 +905,7 @@ Apache License
 
 ========================================================================
 Rust: Apache License 2.0 (Apache-2.0)
-Packages: aws-lc-sys 0.47.0, dunce 1.0.5, pageant 0.2.5, russh 0.66.1, russh-cryptovec 0.66.0, russh-util 0.66.0, sync_wrapper 1.0.2
+Packages: aws-lc-sys 0.47.0, dunce 1.0.5, pageant 0.2.5, russh 0.66.2, russh-cryptovec 0.66.2, russh-util 0.66.0, sync_wrapper 1.0.2
 
 Apache License
 Version 2.0, January 2004
@@ -4444,7 +4444,7 @@ DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: argon2 0.6.0, crypto-bigint 0.7.11, pkcs1 0.8.0, pkcs5 0.8.1, scrypt 0.12.0, sec1 0.8.1, spki 0.8.1, ssh-encoding 0.4.0-rc.2, ssh-key 0.7.0-rc.13
+Packages: argon2 0.6.0, crypto-bigint 0.7.11, pkcs1 0.8.0, pkcs5 0.8.1, scrypt 0.12.0, sec1 0.8.1, spki 0.8.1, ssh-encoding 0.4.3, ssh-key 0.7.1
 
 Copyright (c) 2021-2026 The RustCrypto Project Developers
 
@@ -4650,7 +4650,7 @@ THE SOFTWARE.
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: cpubits 0.1.1, ssh-cipher 0.4.0-rc.0
+Packages: cpubits 0.1.1, ssh-cipher 0.4.0
 
 Copyright (c) 2023-2026 The RustCrypto Project Developers
 
@@ -4758,6 +4758,37 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+========================================================================
+Rust: MIT License (MIT)
+Packages: ssh-derive 0.4.2
+
+Copyright (c) 2024-2026 The RustCrypto Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
