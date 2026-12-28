@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
 Cargo.lock SHA-256: 5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42
-package-lock.json SHA-256: 3f55df1c9d9bdb0f177b9a1b8bb568309ad0ca8b77f1b0c76870825a076629c5
+package-lock.json SHA-256: b035b82cf2f379a4f15c2e2b119394f14c6c95cd0480f99657ea5a82bf39da2a
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
 Review notices, source availability and exact distributed dependencies before release.
@@ -15033,7 +15033,7 @@ SOFTWARE.
 
 
 ========================================================================
-npm: @sveltejs/load-config 0.2.3 (MIT) — LICENSE
+npm: @sveltejs/load-config 0.2.4 (MIT) — LICENSE
 
 Copyright (c) 2020-Present [these people](https://github.com/sveltejs/language-tools/graphs/contributors) 
 
@@ -19282,7 +19282,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ========================================================================
-npm: svelte-check 4.7.9 (MIT) — LICENSE
+npm: svelte-check 4.8.0 (MIT) — LICENSE
 
 Copyright (c) 2020-Present [these people](https://github.com/sveltejs/language-tools/graphs/contributors) 
 
