@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "5258d720a778bf439b9b9ddef657324054399a82f83f7416f499ed12ae73ac42",
+  "cargoLockSha256": "1368b0485e29ef5bbad4eda11b6e650e5ee626396df05daf2a484f66ce47a743",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -1448,7 +1448,7 @@
     },
     {
       "name": "rand",
-      "version": "0.10.4",
+      "version": "0.10.5",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/rust-random/rand"
