@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "6d7d20e0368369b4d61e5ccf54c100f57669ed842e087498c382d6c192a60981",
+  "cargoLockSha256": "bf2eab0f3e4135c358ec2ebabfc91479c500986f3d590c4a3669dfbf717761f9",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -1448,7 +1448,7 @@
     },
     {
       "name": "rand",
-      "version": "0.10.4",
+      "version": "0.10.5",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/rust-random/rand"
@@ -1525,14 +1525,14 @@
     },
     {
       "name": "russh",
-      "version": "0.66.1",
+      "version": "0.66.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
     },
     {
       "name": "russh-cryptovec",
-      "version": "0.66.0",
+      "version": "0.66.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0",
       "repository": "https://github.com/warp-tech/russh"
@@ -1658,7 +1658,7 @@
     },
     {
       "name": "serde",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/serde-rs/serde"
@@ -1672,14 +1672,14 @@
     },
     {
       "name": "serde_core",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/serde-rs/serde"
     },
     {
       "name": "serde_derive",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/serde-rs/serde"
@@ -1832,13 +1832,6 @@
       "repository": "https://github.com/rust-lang/socket2"
     },
     {
-      "name": "softbuffer",
-      "version": "0.4.8",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/rust-windowing/softbuffer"
-    },
-    {
       "name": "spki",
       "version": "0.8.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
@@ -1854,21 +1847,28 @@
     },
     {
       "name": "ssh-cipher",
-      "version": "0.4.0-rc.0",
+      "version": "0.4.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/RustCrypto/SSH"
+    },
+    {
+      "name": "ssh-derive",
+      "version": "0.4.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
     },
     {
       "name": "ssh-encoding",
-      "version": "0.4.0-rc.2",
+      "version": "0.4.3",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
     },
     {
       "name": "ssh-key",
-      "version": "0.7.0-rc.13",
+      "version": "0.7.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/RustCrypto/SSH"
@@ -1952,7 +1952,7 @@
     },
     {
       "name": "tauri",
-      "version": "2.13.0",
+      "version": "2.13.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
@@ -2015,7 +2015,7 @@
     },
     {
       "name": "tauri-runtime-wry",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
