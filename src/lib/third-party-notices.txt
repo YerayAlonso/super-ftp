@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSE NOTICES — WINDOWS SNAPSHOT
-Cargo.lock SHA-256: dd05733779ce66345e0be404b645f23d326533861735ea63e57251e87ed43ed3
+Cargo.lock SHA-256: 9dc02f7fb382bfe32117d2be7a49d875433485fdbe019fd78eadddb0bef10c5b
 package-lock.json SHA-256: 3ce4fdbac6292554dd8332a6a82d224710635e975c59b8763c6e6abecc8188c6
 Generated from the Windows-targeted Cargo dependency graph and installed npm packages.
 Includes build and development dependencies; inclusion does not imply code is shipped.
@@ -5019,7 +5019,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ========================================================================
 Rust: MIT License (MIT)
-Packages: rand 0.10.4
+Packages: rand 0.10.5
 
 Copyright 2018 Developers of the Rand project
 Copyright (c) 2014 The Rust Project Developers
