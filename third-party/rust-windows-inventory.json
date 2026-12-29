@@ -1,7 +1,7 @@
 {
   "target": "x86_64-pc-windows-msvc",
   "tool": "cargo-about 0.9.3",
-  "cargoLockSha256": "aee0a202746f10d2a5bcd7089a87039b59b92309d9c1918f79b5e5a47df2e34c",
+  "cargoLockSha256": "d9d30b1463ba6e1acbe023087fac372ace4d13e3599a7db6f0d84acabc5e2954",
   "scope": "resolved dependency graph; includes build and development dependencies, not a binary bill of materials",
   "packages": [
     {
@@ -1448,7 +1448,7 @@
     },
     {
       "name": "rand",
-      "version": "0.10.4",
+      "version": "0.10.5",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/rust-random/rand"
@@ -1658,7 +1658,7 @@
     },
     {
       "name": "serde",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/serde-rs/serde"
@@ -1672,14 +1672,14 @@
     },
     {
       "name": "serde_core",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/serde-rs/serde"
     },
     {
       "name": "serde_derive",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/serde-rs/serde"
@@ -1832,13 +1832,6 @@
       "repository": "https://github.com/rust-lang/socket2"
     },
     {
-      "name": "softbuffer",
-      "version": "0.4.8",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/rust-windowing/softbuffer"
-    },
-    {
       "name": "spki",
       "version": "0.8.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
@@ -1959,7 +1952,7 @@
     },
     {
       "name": "tauri",
-      "version": "2.13.0",
+      "version": "2.13.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
@@ -2022,7 +2015,7 @@
     },
     {
       "name": "tauri-runtime-wry",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/tauri-apps/tauri"
